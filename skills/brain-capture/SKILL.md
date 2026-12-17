@@ -1,6 +1,6 @@
 ---
 name: brain-capture
-description: Quickly capture raw ideas, links, questions, observations, and conversation fragments into the Technical Brain inbox. Use when the user says 收集, 先记一下, 稍后整理, 放进收集箱, or wants to preserve information without deciding its final category.
+description: 仅在明确要求将原始想法、链接或材料放入个人技术知识库（第二大脑、Technical Brain）收集箱时使用。普通收集资料、项目笔记和 Codex 记忆不触发。
 ---
 
 # Capture To Inbox

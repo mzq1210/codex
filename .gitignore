@@ -1,0 +1,18 @@
+# Codex state and credentials must remain local.
+config.toml
+auth.json
+rules/
+memories/
+sessions/
+history.jsonl
+logs/
+cache/
+*.key
+*.pem
+*.pfx
+*.p12
+.env
+.env.*
+
+# Local backups created by the helper scripts.
+backups/

@@ -1,6 +1,6 @@
 ---
 name: brain-review
-description: Perform a weekly or monthly Technical Brain review by organizing inbox items, checking note health, and creating a concise review. Use when the user says 周复盘, 月度复盘, 整理收集箱, 知识库体检, or wants regular knowledge-base maintenance.
+description: 仅在明确要求对个人技术知识库（第二大脑、Technical Brain）做周月复盘、整理收集箱或检查笔记质量时使用。项目审查和普通工作复盘不触发。
 ---
 
 # Review The Technical Brain

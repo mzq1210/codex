@@ -1,0 +1,4 @@
+interface:
+  display_name: "数据库设计"
+  short_description: "按业务语义设计表结构、字段、约束、索引及兼容迁移，避免过度设计"
+  default_prompt: "请使用 $database-design，结合项目约定评估业务对象与查询需求，给出必要的表结构、索引及兼容方案。"

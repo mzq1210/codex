@@ -1,0 +1,11 @@
+# Public, credential-free provider template.
+# Apply with scripts/enable-https.ps1; do not copy this file over config.toml.
+
+model_provider = "openai-https"
+
+[model_providers.openai-https]
+name = "OpenAI HTTPS"
+base_url = "https://chatgpt.com/backend-api/codex"
+wire_api = "responses"
+requires_openai_auth = true
+supports_websockets = false

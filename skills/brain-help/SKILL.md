@@ -1,6 +1,6 @@
 ---
 name: brain-help
-description: List and explain the Technical Brain repository workflows. Use when the user asks what knowledge-management commands are available, types 帮助, 指令, 命令, 怎么记录, or wants to choose an operation before changing the repository.
+description: 仅在明确询问个人技术知识库（第二大脑、Technical Brain）的指令、操作流程或功能选择时使用。普通开发命令和项目帮助不触发。
 ---
 
 # Technical Brain Help

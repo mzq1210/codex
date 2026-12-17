@@ -1,6 +1,6 @@
 ---
 name: brain-search
-description: Search and synthesize existing knowledge from the Technical Brain repository without changing it. Use when the user says 查找, 搜索知识库, 我以前怎么决定的, 项目规范是什么, or asks a question that should be answered from personal notes first.
+description: 仅在明确要求从个人技术知识库（第二大脑、Technical Brain）只读检索或汇总已有笔记时使用。当前项目的代码搜索、规范查询和历史排查不触发。
 ---
 
 # Search The Technical Brain

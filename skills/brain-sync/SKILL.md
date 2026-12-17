@@ -1,6 +1,6 @@
 ---
 name: brain-sync
-description: Incrementally synchronize cross-project standards and durable collaboration preferences from Codex memory into the Technical Brain. Use when the user says 同步记忆, 同步长期记忆, or 检查新增记忆. Exclude rules, business facts, and state that apply only to a specific project.
+description: 仅在明确要求将 Codex 长期记忆增量同步到个人技术知识库（第二大脑、Technical Brain）时使用。只同步跨项目规范和长期偏好，排除单项目事实及状态。
 ---
 
 # Synchronize Codex Memory

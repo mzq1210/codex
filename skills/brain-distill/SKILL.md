@@ -1,6 +1,6 @@
 ---
 name: brain-distill
-description: Distill conclusions from a conversation, inbox item, project event, or source material into structured Technical Brain notes. Use when the user says 沉淀, 整理成笔记, 加入第二大脑, 记录这个结论, or wants reusable knowledge rather than a raw capture.
+description: 仅在明确要求把资料或结论整理成个人技术知识库（第二大脑、Technical Brain）的结构化笔记时使用。项目协作记录和一般总结不触发。
 ---
 
 # Distill Knowledge
